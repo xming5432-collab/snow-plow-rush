@@ -1,0 +1,22 @@
+{
+  "name": "snow-plow-rush",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Snow Plow Rush — 3D Toy Snow Clearing Game for CrazyGames",
+  "scripts": {
+    "dev": "vite --port 5173 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/core.test.ts"
+  },
+  "dependencies": {
+    "three": "^0.175.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/three": "^0.175.0",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.2"
+  }
+}
